@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="198" viewBox="0 0 840 198" role="img" aria-label="About Zachary Yuan">
+  <rect x="0.5" y="0.5" width="839" height="197" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="28" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#1a7f37">&gt; WHOAMI</text>
+  <text x="762" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="end" letter-spacing="0.6" fill="#59636e">BROWN UNIVERSITY</text>
+  <circle cx="780" cy="26" r="4" fill="#ff5f57" opacity="0.85"/>
+  <circle cx="794" cy="26" r="4" fill="#febc2e" opacity="0.85"/>
+  <circle cx="808" cy="26" r="4" fill="#28c840" opacity="0.85"/>
+  <text x="28" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328">Zachary Yuan</text>
+  <text x="28" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#1a7f37">Applied Math · Computer Science · Neuroscience</text>
+  <line x1="28" y1="104" x2="812" y2="104" stroke="#d0d7de" stroke-dasharray="3 4"/>
+  <text x="28" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#59636e"><tspan fill="#1a7f37">$</tspan> now<tspan x="110" fill="#1f2328">Neural decoding, brain-computer interfaces and neural dynamics models</tspan></text>
+  <text x="28" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#59636e"><tspan fill="#1a7f37">$</tspan> also<tspan x="110" fill="#1f2328">Lap-time simulation for Brown Formula Racing</tspan></text>
+  <text x="28" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#59636e"><tspan fill="#1a7f37">$</tspan> likes<tspan x="110" fill="#1f2328">Writing code and solving logic puzzles</tspan></text>
+</svg>

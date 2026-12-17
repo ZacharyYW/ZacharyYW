@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="306" viewBox="0 0 840 306" role="img" aria-label="Tech stack and languages for ZacharyYW">
+  <rect x="0.5" y="0.5" width="839" height="305" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="28" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#1a7f37">&gt; TECH STACK</text>
+  <text x="762" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="end" letter-spacing="0.6" fill="#59636e">8 LANGUAGES · 30 TOOLS</text>
+  <circle cx="780" cy="26" r="4" fill="#ff5f57" opacity="0.85"/>
+  <circle cx="794" cy="26" r="4" fill="#febc2e" opacity="0.85"/>
+  <circle cx="808" cy="26" r="4" fill="#28c840" opacity="0.85"/>
+  <defs><clipPath id="bar"><rect x="28" y="46" width="784" height="8" rx="4"/></clipPath></defs>
+  <rect x="28" y="46" width="784" height="8" rx="4" fill="#eaeef2"/>
+  <g clip-path="url(#bar)"><rect x="28" y="46" width="285" height="8" fill="#3776AB"/><rect x="313" y="46" width="179" height="8" fill="#3178C6"/><rect x="492" y="46" width="95" height="8" fill="#E5C61A"/><rect x="587" y="46" width="84" height="8" fill="#7F52FF"/><rect x="671" y="46" width="36" height="8" fill="#00B4AB"/><rect x="707" y="46" width="34" height="8" fill="#F34B7D"/><rect x="741" y="46" width="31" height="8" fill="#E16737"/><rect x="772" y="46" width="18" height="8" fill="#663399"/><rect x="790" y="46" width="22" height="8" fill="#8b949e"/></g>
+  <circle cx="33" cy="72" r="5" fill="#3776AB"/>
+  <text x="46" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1f2328">Python <tspan fill="#59636e">36.4%</tspan></text>
+  <circle cx="229" cy="72" r="5" fill="#3178C6"/>
+  <text x="242" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1f2328">TypeScript <tspan fill="#59636e">22.8%</tspan></text>
+  <circle cx="425" cy="72" r="5" fill="#E5C61A"/>
+  <text x="438" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1f2328">JavaScript <tspan fill="#59636e">12.1%</tspan></text>
+  <circle cx="621" cy="72" r="5" fill="#7F52FF"/>
+  <text x="634" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1f2328">Kotlin <tspan fill="#59636e">10.7%</tspan></text>
+  <circle cx="33" cy="94" r="5" fill="#00B4AB"/>
+  <text x="46" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1f2328">Dart <tspan fill="#59636e">4.6%</tspan></text>
+  <circle cx="229" cy="94" r="5" fill="#F34B7D"/>
+  <text x="242" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1f2328">C++ <tspan fill="#59636e">4.4%</tspan></text>
+  <circle cx="425" cy="94" r="5" fill="#E16737"/>
+  <text x="438" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1f2328">MATLAB <tspan fill="#59636e">4.0%</tspan></text>
+  <circle cx="621" cy="94" r="5" fill="#663399"/>
+  <text x="634" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1f2328">CSS <tspan fill="#59636e">2.3%</tspan></text>
+  <circle cx="33" cy="116" r="5" fill="#8b949e"/>
+  <text x="46" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#1f2328">Other <tspan fill="#59636e">2.7%</tspan></text>
+  <rect x="28" y="142" width="78" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(36 148)"><rect width="14" height="14" rx="3" fill="#3776AB"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#FFD43B">Py</text></g>
+  <text x="55" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Python</text>
+  <rect x="114" y="142" width="106" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(122 148)"><rect width="14" height="14" rx="3" fill="#3178C6"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">TS</text></g>
+  <text x="141" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">TypeScript</text>
+  <rect x="228" y="142" width="106" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(236 148)"><rect width="14" height="14" rx="3" fill="#F7DF1E"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#0f172a">JS</text></g>
+  <text x="255" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">JavaScript</text>
+  <rect x="342" y="142" width="78" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(350 148)"><rect width="14" height="14" rx="3" fill="#7F52FF"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">Kt</text></g>
+  <text x="369" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Kotlin</text>
+  <rect x="428" y="142" width="70" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(436 148)"><rect width="14" height="14" rx="3" fill="#E76F00"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fff">J</text></g>
+  <text x="455" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Java</text>
+  <rect x="506" y="142" width="70" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(514 148)"><rect width="14" height="14" rx="3" fill="#00599C"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">C+</text></g>
+  <text x="533" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">C++</text>
+  <rect x="584" y="142" width="70" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(592 148)"><rect width="14" height="14" rx="3" fill="#A8B9CC"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#0f172a">C</text></g>
+  <text x="611" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">C</text>
+  <rect x="662" y="142" width="70" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(670 148)"><rect width="14" height="14" rx="3" fill="#00ADD8"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">Go</text></g>
+  <text x="689" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Go</text>
+  <rect x="740" y="142" width="71" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(748 148)"><rect width="14" height="14" rx="3" fill="#EC6813"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">ml</text></g>
+  <text x="767" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">OCaml</text>
+  <rect x="28" y="174" width="70" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(36 180)"><rect width="14" height="14" rx="3" fill="#0175C2"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fff">D</text></g>
+  <text x="55" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Dart</text>
+  <rect x="106" y="174" width="78" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(114 180)"><rect width="14" height="14" rx="3" fill="#E16737"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fff">M</text></g>
+  <text x="133" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">MATLAB</text>
+  <rect x="192" y="174" width="71" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(200 180)"><rect width="14" height="14" rx="3" fill="#20232a"/><g transform="translate(0.5 0.5) scale(0.82)"><circle cx="8" cy="8" r="1.4" fill="#61DAFB"/><ellipse cx="8" cy="8" rx="6.6" ry="2.4" fill="none" stroke="#61DAFB" stroke-width="1.1" transform="rotate(0 8 8)"/><ellipse cx="8" cy="8" rx="6.6" ry="2.4" fill="none" stroke="#61DAFB" stroke-width="1.1" transform="rotate(60 8 8)"/><ellipse cx="8" cy="8" rx="6.6" ry="2.4" fill="none" stroke="#61DAFB" stroke-width="1.1" transform="rotate(120 8 8)"/></g></g>
+  <text x="219" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">React</text>
+  <rect x="271" y="174" width="85" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(279 180)"><rect width="14" height="14" rx="3" fill="#111827"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fff">N</text></g>
+  <text x="298" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Next.js</text>
+  <rect x="364" y="174" width="78" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(372 180)"><rect width="14" height="14" rx="3" fill="#673AB8"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fff">P</text></g>
+  <text x="391" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Preact</text>
+  <rect x="450" y="174" width="85" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(458 180)"><rect width="14" height="14" rx="3" fill="#339933"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fff">N</text></g>
+  <text x="477" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Node.js</text>
+  <rect x="543" y="174" width="70" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(551 180)"><rect width="14" height="14" rx="3" fill="#E36002"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fff">H</text></g>
+  <text x="570" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Hono</text>
+  <rect x="621" y="174" width="120" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(629 180)"><rect width="14" height="14" rx="3" fill="#38BDF8"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#0f172a">tw</text></g>
+  <text x="648" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Tailwind CSS</text>
+  <rect x="28" y="206" width="70" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(36 212)"><rect width="14" height="14" rx="3" fill="#646CFF"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#FFD62E">V</text></g>
+  <text x="55" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Vite</text>
+  <rect x="106" y="206" width="85" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(114 212)"><rect width="14" height="14" rx="3" fill="#009688"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fff">F</text></g>
+  <text x="133" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">FastAPI</text>
+  <rect x="199" y="206" width="85" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(207 212)"><rect width="14" height="14" rx="3" fill="#02569B"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#54C5F8">F</text></g>
+  <text x="226" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Flutter</text>
+  <rect x="292" y="206" width="141" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(300 212)"><rect width="14" height="14" rx="3" fill="#4285F4"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">JC</text></g>
+  <text x="319" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Jetpack Compose</text>
+  <rect x="441" y="206" width="92" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(449 212)"><rect width="14" height="14" rx="3" fill="#FFCA28"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#0f172a">Fb</text></g>
+  <text x="468" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Firebase</text>
+  <rect x="541" y="206" width="85" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(549 212)"><rect width="14" height="14" rx="3" fill="#EE4C2C"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">PT</text></g>
+  <text x="568" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">PyTorch</text>
+  <rect x="634" y="206" width="120" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(642 212)"><rect width="14" height="14" rx="3" fill="#F7931E"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">sk</text></g>
+  <text x="661" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">scikit-learn</text>
+  <rect x="28" y="238" width="71" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(36 244)"><rect width="14" height="14" rx="3" fill="#013243"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#4DABCF">np</text></g>
+  <text x="55" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">NumPy</text>
+  <rect x="107" y="238" width="78" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(115 244)"><rect width="14" height="14" rx="3" fill="#1f6feb"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">Mj</text></g>
+  <text x="134" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">MuJoCo</text>
+  <rect x="193" y="238" width="162" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(201 244)"><rect width="14" height="14" rx="3" fill="#F38020"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">CF</text></g>
+  <text x="220" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Cloudflare Workers</text>
+  <rect x="363" y="238" width="113" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(371 244)"><rect width="14" height="14" rx="3" fill="#FF9900"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#0f172a">A</text></g>
+  <text x="390" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">AWS Amplify</text>
+  <rect x="484" y="238" width="78" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(492 244)"><rect width="14" height="14" rx="3" fill="#2496ED"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" font-weight="700" fill="#fff">Dk</text></g>
+  <text x="511" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Docker</text>
+  <rect x="570" y="238" width="70" height="26" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g transform="translate(578 244)"><rect width="14" height="14" rx="3" fill="#F05032"/><text x="7" y="10.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fff">G</text></g>
+  <text x="597" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">Git</text>
+  <text x="28" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#59636e">FOCUS: <tspan fill="#424a53">Neuroscience &amp; ML · Full-stack web · Mobile &amp; Wear OS · Motorsport simulation</tspan></text>
+</svg>
