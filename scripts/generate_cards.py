@@ -1,11 +1,13 @@
 """Generate the SVG cards used in README.md, in a dark and a light variant.
 
+The about and tech stack cards use a terminal style; the project cards copy
+GitHub's pinned-repository cards.
+
 Run from the repo root:  python3 scripts/generate_cards.py
 Edit ABOUT, LANGUAGES, STACK and PROJECTS below, then re-run.
 README.md picks the variant matching the viewer's GitHub theme with <picture>.
 """
 
-import hashlib
 from html import escape
 from pathlib import Path
 
@@ -82,20 +84,16 @@ STACK = [
 
 FOCUS = "Neuroscience &amp; ML · Full-stack web · Mobile &amp; Wear OS · Motorsport simulation"
 
-# (title, description, tags, language, language colour)
+# (title, description, tools, language)
 PROJECTS = [
-    ("Postmark",
-     "Read receipts and link-click tracking for Gmail: an MV3 extension plus its own server.",
-     "Chrome MV3 · Hono · Cloudflare", "TypeScript", "#3178C6"),
-    ("perennial",
-     "Android and Wear OS app that uses smartwatch sensors to help track chronic pain.",
-     "Compose · Wear OS · Firebase", "Kotlin", "#7F52FF"),
-    ("Syntho-Limb",
-     "Brain-computer interface that decodes fMRI motor intent to drive a robotic arm.",
-     "PyTorch · LSTM · MuJoCo", "Python", "#3776AB"),
-    ("BFR LapSim",
-     "Lap-time simulator for Brown Formula Racing: a Flutter app over a MATLAB solver.",
-     "Flutter · MATLAB · fl_chart", "Dart", "#00B4AB"),
+    ("postmark", "Read receipts and link-click tracking for Gmail, built as a browser extension with its own server.",
+     "Chrome MV3, Hono, Cloudflare Workers", "TypeScript"),
+    ("perennial", "Android and Wear OS app that uses smartwatch sensors to help people track chronic pain.",
+     "Jetpack Compose, Firebase", "Kotlin"),
+    ("synth-limb", "Brain-computer interface pipeline that decodes fMRI motor intent to drive a simulated robotic arm.",
+     "PyTorch, MuJoCo", "Python"),
+    ("BFR_lapsim", "Lap-time simulator for Brown Formula Racing: a Flutter app on top of a MATLAB vehicle solver.",
+     "Flutter, MATLAB", "Dart"),
 ]
 
 
@@ -185,53 +183,67 @@ def stack_svg(t):
     return frame(W, y + 18, "Tech stack and languages for ZacharyYW", t, out)
 
 
-def wrap(s, width=44, lines=2):
+
+# Project cards follow GitHub's pinned-repo cards: its font, palette and language colours.
+PFONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
+PROJECT_THEMES = {
+    "dark": dict(bg="#0d1117", border="#30363d", muted="#8b949e", text="#c9d1d9", bright="#f0f6fc"),
+    "light": dict(bg="#ffffff", border="#d0d7de", muted="#59636e", text="#31373d", bright="#1f2328"),
+}
+LANG_COLOURS = {"Python": "#3572A5", "TypeScript": "#3178C6", "Kotlin": "#A97BFF", "Dart": "#00B4AB"}
+
+
+def ptext(x, y, s, size, fill, weight=None, anchor=None):
+    extra = (f' font-weight="{weight}"' if weight else "") + (f' text-anchor="{anchor}"' if anchor else "")
+    return f'<text x="{x}" y="{y}" font-family="{PFONT}" font-size="{size}"{extra} fill="{fill}">{s}</text>'
+
+
+def pframe(w, h, label, t, body):
+    return "\n  ".join([
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label)}">',
+        f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="6" fill="{t["bg"]}" stroke="{t["border"]}"/>',
+        *body,
+    ]) + "\n</svg>\n"
+
+
+def text_width(s, size):
+    """Rough width of s in the system sans font."""
+    narrow, wide = set("ijlt.,:;'| fr()-"), set("mwMW")
+    units = sum(0.3 if c in narrow else 0.85 if c in wide else 0.6 if c.isupper() else 0.53 for c in s)
+    return units * size
+
+
+def wrap(s, size, width):
     rows, cur = [], ""
-    for w in s.split():
-        if len(cur) + len(w) + (1 if cur else 0) <= width:
-            cur = f"{cur} {w}".strip()
+    for word in s.split():
+        trial = f"{cur} {word}".strip()
+        if text_width(trial, size) <= width:
+            cur = trial
         else:
             rows.append(cur)
-            cur = w
+            cur = word
     rows.append(cur)
-    if len(rows) > lines:
-        raise ValueError(f"description too long for {lines} lines: {s!r}")
+    if len(rows) > 2:
+        raise ValueError(f"description too long for two lines: {s!r}")
     return rows
 
 
-def mix(colour, other, k):
-    a = [int(colour[i:i + 2], 16) for i in (1, 3, 5)]
-    b = [int(other[i:i + 2], 16) for i in (1, 3, 5)]
-    return "#" + "".join(f"{round(x * k + y * (1 - k)):02x}" for x, y in zip(a, b))
-
-
-def identicon(seed, colour, t, dark):
-    """8x8 mirrored pixel sprite inside a 64x64 tile, seeded by the project name."""
-    h = hashlib.sha256(seed.encode()).digest()
-    tile = mix(colour, t["bg"], 0.16)
-    second = t["bright"] if dark else mix(colour, "#000000", 0.55)
-    out = [f'<rect x="18" y="26" width="64" height="64" rx="10" fill="{tile}" stroke="{mix(colour, t["bg"], 0.35)}"/>']
-    for row in range(8):
-        for col in range(4):
-            bit = h[row * 4 + col]
-            if bit % 3:
-                fill = colour if bit % 2 else second
-                for c in {col, 7 - col}:
-                    out.append(f'<rect x="{26 + c * 6}" y="{34 + row * 6}" width="6" height="6" fill="{fill}"/>')
-    return out
-
-
-def project_svg(title, desc, tags, lang, colour, t, dark):
-    out = [f'<defs><clipPath id="card"><rect x="1" y="1" width="406" height="122" rx="11.5"/></clipPath></defs>',
-           f'<rect x="1" y="1" width="406" height="3" fill="{colour}" opacity="0.9" clip-path="url(#card)"/>']
-    out += identicon(title, colour, t, dark)
-    out.append(text(98, 34, escape(title), 15, t["bright"], SANS, 700))
-    for i, line in enumerate(wrap(desc)):
-        out.append(text(98, 55 + 17 * i, escape(line), 12, t["text"], SANS))
-    out.append(text(98, 105, escape(tags), 10.5, t["muted"]))
-    out.append(f'<circle cx="{390 - round(5.8 * len(lang)) - 10}" cy="101" r="5" fill="{colour}"/>')
-    out.append(text(390, 105, lang, 11.5, t["muted"], SANS, anchor="end"))
-    return frame(408, 124, f"Project {title}", t, out)
+def project_svg(title, desc, tools, lang, t):
+    W, H, L = 408, 116, 18
+    colour = LANG_COLOURS.get(lang, t["muted"])
+    book = ('<path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8'
+            'a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z'
+            'M5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.25.25 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"')
+    out = [
+        f'<g transform="translate({L} 18)">{book} fill="{t["muted"]}"/></g>',
+        ptext(L + 24, 31, escape(title), 14, t["bright"], 600),
+    ]
+    for i, line in enumerate(wrap(desc, 12.5, W - 2 * L)):
+        out.append(ptext(L, 56 + 18 * i, escape(line), 12.5, t["text"]))
+    out.append(f'<circle cx="{L + 6}" cy="{H - 20}" r="6" fill="{colour}"/>')
+    out.append(f'<text x="{L + 18}" y="{H - 16}" font-family="{PFONT}" font-size="12" fill="{t["muted"]}">'
+               f'{escape(lang)}<tspan dx="14">{escape(tools)}</tspan></text>')
+    return pframe(W, H, f"Project {title}", t, out)
 
 
 def main():
@@ -239,12 +251,12 @@ def main():
     for old in OUT.glob("*.svg"):
         old.unlink()
     for name, t in THEMES.items():
-        dark = name == "dark"
         (OUT / f"about-{name}.svg").write_text(about_svg(t))
         (OUT / f"stack-{name}.svg").write_text(stack_svg(t))
+    for name, t in PROJECT_THEMES.items():
         for i, p in enumerate(PROJECTS, 1):
-            (OUT / f"project-{i}-{name}.svg").write_text(project_svg(*p, t, dark))
-    print(f"wrote about, stack and {len(PROJECTS)} project cards ({', '.join(THEMES)}) to {OUT}")
+            (OUT / f"project-{i}-{name}.svg").write_text(project_svg(*p, t))
+    print(f"wrote about, stack and {len(PROJECTS)} project cards (dark, light) to {OUT}")
 
 
 if __name__ == "__main__":

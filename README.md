@@ -1,9 +1,3 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=ZacharyYW.ZacharyYW&left_color=%2330363d&right_color=%232ea043">
-
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2EA043&center=true&vCenter=true&width=520&height=50&lines=%24+whoami;Zachary+Yuan+%40+Brown+University;Applied Math+%C3%97+CS+%C3%97+Neuroscience" alt="Zachary Yuan">
-</h1>
-
 <p align="center">
   <code><a href="https://zacharyyw.github.io" title="Portfolio">🕹️ Portfolio</a></code>
   <code><a href="https://www.linkedin.com/in/zacharywyuan/" title="LinkedIn Profile"><img width="14" src="images/linkedin.svg"> LinkedIn</a></code>
@@ -19,19 +13,19 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/stack-light.svg"><img src="./cards/stack-dark.svg" alt="Tech stack and languages for ZacharyYW"></picture>
 </p>
 
-## `> projects`
+### Projects
 
 <p align="center">
-  <a href="https://github.com/ZacharyYW/postmark"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/project-1-light.svg"><img src="./cards/project-1-dark.svg" width="48.5%" alt="Postmark"></picture></a>
+  <a href="https://github.com/ZacharyYW/postmark"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/project-1-light.svg"><img src="./cards/project-1-dark.svg" width="48.5%" alt="postmark"></picture></a>
   <a href="https://github.com/ZacharyYW/perennial"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/project-2-light.svg"><img src="./cards/project-2-dark.svg" width="48.5%" alt="perennial"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZacharyYW/synth-limb"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/project-3-light.svg"><img src="./cards/project-3-dark.svg" width="48.5%" alt="Syntho-Limb"></picture></a>
-  <a href="https://github.com/ZacharyYW/BFR_lapsim"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/project-4-light.svg"><img src="./cards/project-4-dark.svg" width="48.5%" alt="BFR LapSim"></picture></a>
+  <a href="https://github.com/ZacharyYW/synth-limb"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/project-3-light.svg"><img src="./cards/project-3-dark.svg" width="48.5%" alt="synth-limb"></picture></a>
+  <a href="https://github.com/ZacharyYW/BFR_lapsim"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./cards/project-4-light.svg"><img src="./cards/project-4-dark.svg" width="48.5%" alt="BFR_lapsim"></picture></a>
 </p>
 
-<p align="center"><sub><a href="https://github.com/ZacharyYW?tab=repositories">more on my repositories page →</a></sub></p>
+<p align="center"><sub><a href="https://github.com/ZacharyYW?tab=repositories">More on my repositories page</a></sub></p>
 
 <!---
 " at the very bottom to enable
